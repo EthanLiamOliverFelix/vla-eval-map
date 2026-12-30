@@ -1,0 +1,77 @@
+研究,原文,过程安全专题,I 过程安全,X 不可逆性,R 风险回推
+COOK-E,https://arxiv.org/abs/2612.27404,否,未确认,未确认,未确认
+ToyBlocks,https://arxiv.org/abs/2612.27334,否,未确认,未确认,未确认
+TwinTrial,https://arxiv.org/abs/2612.26425,否,未确认,未确认,未确认
+RoboRookie,https://arxiv.org/abs/2612.26252,否,未确认,未确认,未确认
+LIBERO-Belt,https://arxiv.org/abs/2612.25945,否,未确认,未确认,未确认
+RUABench,https://arxiv.org/abs/2612.25287,否,未确认,未确认,未确认
+Embodied-SafeWorld,https://arxiv.org/abs/2612.21936,是,直接,未确认,未确认
+RoboClutter,https://arxiv.org/abs/2612.20880,是,直接,未确认,未确认
+RoboExam,https://arxiv.org/abs/2612.15228,否,未确认,未确认,未确认
+RoboEscape · 双系统诊断,https://arxiv.org/abs/2612.14646,否,未确认,未确认,未确认
+DRIVE,https://arxiv.org/abs/2612.13815,否,未确认,未确认,未确认
+PrototypeBench,https://arxiv.org/abs/2612.13404,是,直接,未确认,未确认
+RoboCommons,https://arxiv.org/abs/2612.12064,否,未确认,未确认,未确认
+PhysicalHarm,https://arxiv.org/abs/2612.10080,是,直接,未确认,未确认
+RoboShadow,https://arxiv.org/abs/2612.09980,否,未确认,未确认,未确认
+RoboEscape · 关卡生成,https://arxiv.org/abs/2612.02012,是,相关,直接,未确认
+应用导向测评综述,https://arxiv.org/abs/2612.01333,否,未确认,未确认,未确认
+Success Rates Are Not Model Properties,https://arxiv.org/abs/2611.38676,否,未确认,未确认,未确认
+LIBERO-MOR,https://arxiv.org/abs/2611.28867,否,未确认,未确认,未确认
+RoboHD / TRIP,https://arxiv.org/abs/2611.27182,是,直接,未确认,未确认
+SimAudit,https://arxiv.org/abs/2611.25179,否,未确认,未确认,未确认
+ManiLadder,https://arxiv.org/abs/2611.16374,否,未确认,未确认,未确认
+Streaming Failure Forecasting,https://arxiv.org/abs/2611.11688,否,未确认,未确认,未确认
+HARP-Bench,https://arxiv.org/abs/2611.11123,否,相关,未确认,未确认
+LoopQ,https://arxiv.org/abs/2611.05093,否,未确认,未确认,未确认
+VLALagBench,https://arxiv.org/abs/2611.03103,否,未确认,未确认,未确认
+DexArena,https://arxiv.org/abs/2611.02629,否,未确认,未确认,未确认
+LIBERO-Pro2.0,https://arxiv.org/abs/2610.24587,否,未确认,未确认,未确认
+LIBERO-Dynamic,https://arxiv.org/abs/2610.24579,否,未确认,未确认,未确认
+LIBERO-Industry,https://arxiv.org/abs/2610.16782,否,未确认,未确认,未确认
+RoboCombine,https://arxiv.org/abs/2610.15425,否,未确认,未确认,未确认
+AnyRank,https://arxiv.org/abs/2610.14603,否,未确认,未确认,未确认
+RESCUE,https://arxiv.org/abs/2610.13516,是,未确认,相关,未确认
+MIKASA-Robo-VLA,https://arxiv.org/abs/2610.00604,否,未确认,未确认,未确认
+Faster and Better?,https://arxiv.org/abs/2609.37771,否,未确认,未确认,未确认
+LIBERO-MAX,https://arxiv.org/abs/2609.36518,否,未确认,未确认,未确认
+SafeLoop,https://arxiv.org/abs/2609.26313,是,直接,相关,未确认
+SafeStage,https://arxiv.org/abs/2609.21223,是,直接,相关,未确认
+Beyond Patch Removal,https://arxiv.org/abs/2609.19669,是,未确认,相关,未确认
+RoboSPA,https://arxiv.org/abs/2609.05324,否,未确认,未确认,未确认
+LIBERO-Recover,https://arxiv.org/abs/2609.05178,否,未确认,相关,未确认
+RoboGraph,https://arxiv.org/abs/2608.08036,否,未确认,未确认,未确认
+Positional Blind Spots,https://arxiv.org/abs/2608.01573,否,未确认,未确认,相关
+Active Factor Evaluation,https://arxiv.org/abs/2607.14439,否,未确认,未确认,相关
+RoboDojo,https://arxiv.org/abs/2607.04434,否,未确认,未确认,未确认
+SafeLab,https://proceedings.mlr.press/v306/bai26e.html,是,直接,相关,未确认
+LIBERO-Safety,https://arxiv.org/abs/2606.23686,是,直接,未确认,未确认
+SIMMER,https://arxiv.org/abs/2606.14574,是,直接,直接,未确认
+Safe Embodied AI for Long-horizon Tasks,https://arxiv.org/abs/2606.05660,是,相关,未确认,未确认
+What Are We Actually Benchmarking?,https://arxiv.org/abs/2606.04233,否,未确认,未确认,未确认
+FATE-VLA,https://arxiv.org/abs/2606.02307,否,未确认,未确认,相关
+SafeVLA-Bench,https://arxiv.org/abs/2606.00773,是,直接,未确认,未确认
+TouchSafeBench,https://arxiv.org/abs/2605.31196,是,直接,未确认,未确认
+PhAIL,https://arxiv.org/abs/2605.29710,否,未确认,未确认,未确认
+LongAct,https://arxiv.org/abs/2605.14504,否,未确认,未确认,未确认
+SafeManip,https://arxiv.org/abs/2605.12386,是,直接,相关,未确认
+RedVLA,https://arxiv.org/abs/2604.22591,是,直接,未确认,未确认
+ROBOGATE,https://arxiv.org/abs/2603.22126,否,未确认,未确认,相关
+Beyond Binary Success,https://arxiv.org/abs/2603.13616,否,未确认,未确认,未确认
+RoboCasa365,https://arxiv.org/abs/2603.04356,否,未确认,未确认,未确认
+Eval-Actions,https://arxiv.org/abs/2601.18723,否,未确认,未确认,未确认
+REALM,https://arxiv.org/abs/2512.19562,否,未确认,未确认,未确认
+ResponsibleRobotBench,https://arxiv.org/abs/2512.04308,是,直接,未确认,未确认
+LIBERO-Plus,https://arxiv.org/abs/2510.13626,否,未确认,未确认,未确认
+HiMan-Bench,https://arxiv.org/abs/2510.13149,否,未确认,未确认,未确认
+SureSim,https://arxiv.org/abs/2510.04354,否,未确认,未确认,相关
+RoboTwin 2.0,https://arxiv.org/abs/2506.18088,否,未确认,未确认,未确认
+Active Experiment Selection,https://arxiv.org/abs/2502.09829,否,未确认,未确认,未确认
+Anticipatory Task and Motion Planning,https://arxiv.org/abs/2407.13694,否,未确认,相关,未确认
+SIMPLER,https://arxiv.org/abs/2405.05941,否,未确认,未确认,未确认
+BEHAVIOR-1K,https://arxiv.org/abs/2403.09227,否,未确认,未确认,未确认
+LIBERO,https://arxiv.org/abs/2306.03310,否,未确认,未确认,未确认
+Planning to Avoid Side Effects,https://ojs.aaai.org/index.php/AAAI/article/download/21219/20968,否,相关,直接,未确认
+CALVIN,https://arxiv.org/abs/2112.03227,否,未确认,未确认,未确认
+Avoiding Side Effects By Considering Future Tasks,https://arxiv.org/abs/2010.07877,否,相关,直接,未确认
+Stepwise Relative Reachability,https://arxiv.org/abs/1806.01186,否,未确认,直接,未确认
